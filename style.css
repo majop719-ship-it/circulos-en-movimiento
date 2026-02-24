@@ -1,0 +1,73 @@
+body{
+  background-color:#0f0f1a;
+}
+div{
+  width:160px;
+  height:160px;
+  border-radius:50%;
+  position:relative;
+  top:60px; /* todos a la misma altura */
+  animation-duration:6s;
+  animation-iteration-count: infinite;
+}
+.circulo1{
+  background-color:pink;
+  left:50px;
+  animation-name:izq1;
+}
+.circulo2{
+  background-color:lightblue;
+  left:250px;
+  animation-name:izq2;
+}
+.circulo3{
+  background-color:purple;
+  left:650px;
+  animation-name:der1;
+}
+.circulo4{
+  background-color:lightgreen;
+  left:850px;
+  animation-name:der2;
+}
+@keyframes izq1{
+  0%{
+    left:50px;
+    background-color:pink;
+  }
+  100%{
+    left:350px;
+    background-color:hotpink;
+  }
+}
+
+@keyframes izq2{
+  0%{
+    left:250px;
+    background-color:lightblue;
+  }
+  100%{
+    left:450px;
+    background-color:deepskyblue;
+  }
+}
+@keyframes der1{
+  0%{
+    left:650px;
+    background-color:purple;
+  }
+  100%{
+    left:450px;
+    background-color:mediumpurple;
+  }
+}
+@keyframes der2{
+  0%{
+    left:850px;
+    background-color:lightgreen;
+  }
+  100%{
+    left:550px;
+    background-color:mediumseagreen;
+  }
+}
